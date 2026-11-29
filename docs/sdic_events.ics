@@ -5,27 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:SDIC Scouting Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:coastal-sage-scouting-for-clean-waterways@sdicscouting.org
-DTSTAMP:20261128T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Scouting for Clean Waterways
-DESCRIPTION:Scouting for Clean Waterways\nCub Scouts - The Champions for N
- ature elective Adventure\, across all of the ranks\, is conservation-them
- ed\, and there’s a Scouting for Clean Water-ways option for each one. E
- arn a certificate!\nScouts BSA/Venturing/Sea Scouts - Scouting for Clean 
- Waterways service projects count toward rank advancement and also counts 
- toward the Conservation Good Turn Award. Earn a certificate!\nSign up by 
- November 25! Send email to: doris.mccarthy@sdsu.edu. Include district\, u
- nit number\, contact name\, and number of participants. Youth must be acc
- ompanied by an adult. Log your hours on Scoutbook Plus!\n‍\nTogether\, 
- let’s make a positive impact on our environment and protect our preciou
- s water resources for future generations\n\nhttps://www.sdicscouting.org/
- events/coastal-sage-scouting-for-clean-waterways
-URL:https://www.sdicscouting.org/events/coastal-sage-scouting-for-clean-wa
- terways
-END:VEVENT
-BEGIN:VEVENT
 UID:msr-work-party-dec@sdicscouting.org
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205
