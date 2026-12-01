@@ -1,6 +1,22 @@
 {
  "history": [
   {
+   "at": "2026-12-01T03:56:51Z",
+   "added": [
+    {
+     "uid": "roundtable-coastal-sage-20271209",
+     "title": "Coastal Sage Roundtable",
+     "start": "2027-12-09",
+     "end": "2027-12-09",
+     "time": "6:30 PM – 8:00 PM",
+     "location": "Northminster Presbyterian Church, 4324 Clairemont Mesa Blvd, San Diego, CA 92117",
+     "url": "https://www.sdicscouting.org/leading-scouts/districts/coastal-sage"
+    }
+   ],
+   "removed": [],
+   "changed": []
+  },
+  {
    "at": "2026-11-24T23:04:38Z",
    "added": [
     {

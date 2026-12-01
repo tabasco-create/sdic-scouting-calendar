@@ -2053,6 +2053,20 @@ LOCATION:San Diego Youth Aquatic Center\, 1750 Fiesta Island Rd\, San Dieg
  o\, CA 92109
 END:VEVENT
 BEGIN:VEVENT
+UID:roundtable-coastal-sage-20271209@sdicscouting.org
+DTSTAMP:20271209T000000Z
+DTSTART;TZID=America/Los_Angeles:20271209T183000
+DTEND;TZID=America/Los_Angeles:20271209T200000
+SUMMARY:Coastal Sage Roundtable
+DESCRIPTION:Monthly district meeting for Scouters. Added from the Coastal 
+ Sage District page (not listed on the council events page)\; check with y
+ our unit leaders if a month is skipped.\n\nhttps://www.sdicscouting.org/l
+ eading-scouts/districts/coastal-sage
+URL:https://www.sdicscouting.org/leading-scouts/districts/coastal-sage
+LOCATION:Northminster Presbyterian Church\, 4324 Clairemont Mesa Blvd\, Sa
+ n Diego\, CA 92117
+END:VEVENT
+BEGIN:VEVENT
 UID:cope-weekend-2027-12@sdicscouting.org
 DTSTAMP:20271210T000000Z
 DTSTART;VALUE=DATE:20271210
