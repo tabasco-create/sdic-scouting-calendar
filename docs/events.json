@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-01T03:56:51Z",
- "updated_at": "2026-12-01T03:56:51Z",
+ "checked_at": "2026-12-02T11:52:17Z",
+ "updated_at": "2026-12-02T11:52:17Z",
  "tracking_since": "2026-10-08T00:46:56Z",
  "events": [
   {
@@ -50,7 +50,7 @@
   },
   {
    "uid": "bb-and-archery-training",
-   "title": "BB and Archery training",
+   "title": "BB and Archery Training",
    "start": "2026-12-12",
    "end": "2026-12-12",
    "time": null,
@@ -92,6 +92,24 @@
    "time": null,
    "location": "",
    "url": "https://www.sdicscouting.org/events/scout-night-with-gulls-hockey"
+  },
+  {
+   "uid": "first-aid-merit-badge-day",
+   "title": "First Aid MB Day",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "time": null,
+   "location": "1207 Upas st. San Diego, CA 92103, US",
+   "url": "https://www.sdicscouting.org/events/first-aid-merit-badge-day"
+  },
+  {
+   "uid": "emergency-preparedness-safety-mb",
+   "title": "Emergency Preparedness & Safety MB",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "time": null,
+   "location": "1207 Upas st. San Diego, CA 92103, US",
+   "url": "https://www.sdicscouting.org/events/emergency-preparedness-safety-mb"
   },
   {
    "uid": "american-red-cross-lifeguard-class-2026",
@@ -139,6 +157,15 @@
    "url": "https://www.sdicscouting.org/events/cope-weekend-2027-1"
   },
   {
+   "uid": "environmental-science-mb-day",
+   "title": "Environmental Science MB Day",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "time": null,
+   "location": "Living Coast Discovery Center, 1000 Gunpowder Point Dr PARKING, Chula Vista, CA 91910",
+   "url": "https://www.sdicscouting.org/events/environmental-science-mb-day"
+  },
+  {
    "uid": "wilderness-and-remote-first-aid-jan-2027",
    "title": "Wilderness and Remote First Aid",
    "start": "2027-01-09",
@@ -173,6 +200,15 @@
    "time": null,
    "location": "Mataguay Scout Ranch, 27955 CA-79, Santa Ysabel, CA 92076",
    "url": "https://www.sdicscouting.org/events/search---rescue-merit-badge-weekend"
+  },
+  {
+   "uid": "bird-study-mb-day",
+   "title": "Bird Study MB Day",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "time": null,
+   "location": "Living Coast Discovery Center, 1000 Gunpowder Point Dr PARKING, Chula Vista, CA 91910",
+   "url": "https://www.sdicscouting.org/events/bird-study-mb-day"
   },
   {
    "uid": "spring-personal-management-merit-badge-workshop-20270201",

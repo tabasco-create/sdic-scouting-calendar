@@ -136,8 +136,8 @@ UID:bb-and-archery-training@sdicscouting.org
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:BB and Archery training
-DESCRIPTION:BB and Archery training\nInterested in helping Scouts develop 
+SUMMARY:BB and Archery Training
+DESCRIPTION:BB and Archery Training\nInterested in helping Scouts develop 
  their BB and archery skills? Join us for SDIC BB & Archery Rangemaster Tr
  aining on Saturday\, December 12\, from 9 a.m. to 12 p.m. at Camp Balboa 
  (SDIC Headquarters).\nThis training is an opportunity to get involved as 
@@ -175,6 +175,39 @@ DESCRIPTION:Scout Night with Gulls Hockey\nBSA Gulls Hockey Night\nJoin th
  ulls with fellow Scouts\, families\, and friends.\n‍\n\nhttps://www.sdi
  cscouting.org/events/scout-night-with-gulls-hockey
 URL:https://www.sdicscouting.org/events/scout-night-with-gulls-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:first-aid-merit-badge-day@sdicscouting.org
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:First Aid MB Day
+DESCRIPTION:First Aid MB Day\nFirst Aid Merit Badge\nCheck in starts:\n8:5
+ 0am\nClass runs\n: 9:00am - 3:45pm\nPick up:\n3:45pm - 4:00pm\nDesigned f
+ or\nages 11-17.\nScouts will have the opportunity to earn the\nFirst Aid 
+ Merit Badge\n‍\nCost\n: $65 | $20 per day for early check-in and late c
+ heck-out: 8:30am - 5:00pm\nLunch is NOT included. You may bring a sack lu
+ nch. Youth must be pre-registered. NO WALK-IN'S.\n\nhttps://www.sdicscout
+ ing.org/events/first-aid-merit-badge-day
+URL:https://www.sdicscouting.org/events/first-aid-merit-badge-day
+LOCATION:1207 Upas st. San Diego\, CA 92103\, US
+END:VEVENT
+BEGIN:VEVENT
+UID:emergency-preparedness-safety-mb@sdicscouting.org
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Emergency Preparedness & Safety MB
+DESCRIPTION:Emergency Preparedness & Safety MB\nEmergency Preparedness and
+  Safety Merit Badge\nCheck in starts:\n8:50am\nClass runs\n: 9:00am - 3:4
+ 5pm\nPick up\n: 3:45pm - 4:00pm\nDesigned for ages 11-17. | Scouts will h
+ ave the opportunity to earn the Emergency Preparedness and Safety Merit B
+ adge\nCost:\n$65 | $20 per day for early check-in and late check-out: 8:3
+ 0am - 5:00pm\nLunch is NOT included. You may bring a sack lunch. Youth mu
+ st be pre-registered. NO WALK-IN'S.\n\nhttps://www.sdicscouting.org/event
+ s/emergency-preparedness-safety-mb
+URL:https://www.sdicscouting.org/events/emergency-preparedness-safety-mb
+LOCATION:1207 Upas st. San Diego\, CA 92103\, US
 END:VEVENT
 BEGIN:VEVENT
 UID:american-red-cross-lifeguard-class-2026@sdicscouting.org
@@ -289,6 +322,25 @@ LOCATION:San Diego-Imperial Council\, Boy Scouts of America\, 1207 Upas St
  \, San Diego\, CA 92103\, USA
 END:VEVENT
 BEGIN:VEVENT
+UID:environmental-science-mb-day@sdicscouting.org
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Environmental Science MB Day
+DESCRIPTION:Environmental Science MB Day\nDiscover the science of a health
+ y planet and work towards earning this Eagle Rank required Merit Badge at
+  the Living Coast! Go on trail walks with our educator team to learn abou
+ t erosion\, habitat restoration\, and the importance of pollinators. Scou
+ ts will also discuss and learn about the Clean Air & Water Acts\, resourc
+ e recovery\, and pollution reduction.\nFor this program\, scouts should b
+ ring:\nNotebook\nPen / Pencil\nSack Lunch\nRefillable water bottle.\nCome
+  to the program with good walking shoes\, a hat\, and sunscreen.\nCost\n:
+  $40\n\nhttps://www.sdicscouting.org/events/environmental-science-mb-day
+URL:https://www.sdicscouting.org/events/environmental-science-mb-day
+LOCATION:Living Coast Discovery Center\, 1000 Gunpowder Point Dr PARKING\,
+  Chula Vista\, CA 91910
+END:VEVENT
+BEGIN:VEVENT
 UID:roundtable-coastal-sage-20270114@sdicscouting.org
 DTSTAMP:20270114T000000Z
 DTSTART;TZID=America/Los_Angeles:20270114T183000
@@ -339,6 +391,26 @@ DESCRIPTION:Search & Rescue Merit Badge Day\nDesigned for ages 11-17\nScou
 URL:https://www.sdicscouting.org/events/search---rescue-merit-badge-weeken
  d
 LOCATION:Mataguay Scout Ranch\, 27955 CA-79\, Santa Ysabel\, CA 92076
+END:VEVENT
+BEGIN:VEVENT
+UID:bird-study-mb-day@sdicscouting.org
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Bird Study MB Day
+DESCRIPTION:Bird Study MB Day\nEarn your bird study merit badge at the Liv
+ ing coast! take a walk with our educator team and learn to identify nativ
+ e bird species by sight and song. learn about birds’ migratory ranges\,
+  how to best utilize a field guide\, and bird anatomy. this program fulfi
+ lls most merit badge requirements with the help and guidance of living co
+ ast naturalists!\nFor this program\, scouts should bring:\nNotebook\nPen 
+ / Pencil\nSack Lunch\nRefillable water bottle\nStart your 20-species list
+  before the badge day if possible.\nCome to the program with good walking
+  shoes\, a hat\, and sunscreen.\nCost\n: $40\n\nhttps://www.sdicscouting.
+ org/events/bird-study-mb-day
+URL:https://www.sdicscouting.org/events/bird-study-mb-day
+LOCATION:Living Coast Discovery Center\, 1000 Gunpowder Point Dr PARKING\,
+  Chula Vista\, CA 91910
 END:VEVENT
 BEGIN:VEVENT
 UID:spring-personal-management-merit-badge-workshop-20270201@sdicscouting.
