@@ -1,6 +1,22 @@
 {
  "history": [
   {
+   "at": "2026-12-04T21:31:36Z",
+   "added": [
+    {
+     "uid": "university-of-scouting",
+     "title": "University of Scouting",
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "time": null,
+     "location": "Point Loma Nazarene University, 3900 Lomaland Dr, San Diego, CA 92106",
+     "url": "https://www.sdicscouting.org/events/university-of-scouting"
+    }
+   ],
+   "removed": [],
+   "changed": []
+  },
+  {
    "at": "2026-12-02T11:52:17Z",
    "added": [
     {

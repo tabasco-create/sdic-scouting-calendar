@@ -1745,6 +1745,37 @@ LOCATION:San Diego Youth Aquatic Center\, 1750 Fiesta Island Rd\, San Dieg
  o\, CA 92109
 END:VEVENT
 BEGIN:VEVENT
+UID:university-of-scouting@sdicscouting.org
+DTSTAMP:20270814T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:University of Scouting
+DESCRIPTION:University of Scouting\nYour Journey to Excellence!\nCALLING A
+ LL ADULT VOLUNTEERS AND YOUTH LEADERS!\nJoin us for the largest training 
+ event of the year! Learn new ideas from fantastic instructors and earn yo
+ ur BACHELORS\, MASTERS\, OR DOCTORATE DEGREE IN SCOUTING. Bring your dist
+ rict and unit committee\, unit leaders\, interested parents\, and youth l
+ eaders for a day of learning and camaraderie!\nAugust 14\, 2027 @ 8:00am-
+ 4:00pm\nYour choice of more than 80 classes!\nCourses for:\n‍\nCub Scou
+ t Leader Sessions\n-Using STEM in Den Meetings\n-Summertime Activities\n-
+ Pack Leader Training\n-Den Leader Advancement Helps\n-Many Classes for Ea
+ ch Scouting Position!\n‍\nScouts BSA Leader Sessions\n-Life-to-Eagle Pr
+ ocess / Boards of Review\n-Using STEM topics in Scout meetings\n-Merit Ba
+ dge Counselor Training\n-Advancement / Troop Board of Review\n-Meeting Id
+ eas That Lead to a Quality Program\n‍\nVenturing/Sea Scouts/Others\n-Re
+ cognition/Advancement in Venturing\n-Protecting Youth from Internet Preda
+ tors\n-Planning a High Adventure Event\n-Leave No Trace – Outdoor Ethic
+ s\n-Campmaster Program\n‍\nAnd Much More…\n-Special Needs / Scouts wi
+ th DisAbilities\n-Internet Advancement/Scoutbook\n-High Adventure Opportu
+ nities\n-Ideas to Grow Your Unit!\n-Nova/Supernova Awards\n‍\nFor more 
+ information\, or if you’d like to teach a class\, contact:\ndoris.mccar
+ thy@sdsu.edu\nCourse Catalog\n\nhttps://www.sdicscouting.org/events/unive
+ rsity-of-scouting
+URL:https://www.sdicscouting.org/events/university-of-scouting
+LOCATION:Point Loma Nazarene University\, 3900 Lomaland Dr\, San Diego\, C
+ A 92106
+END:VEVENT
+BEGIN:VEVENT
 UID:community-adventure-day-5@sdicscouting.org
 DTSTAMP:20270828T000000Z
 DTSTART;VALUE=DATE:20270828
