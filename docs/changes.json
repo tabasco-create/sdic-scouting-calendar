@@ -1,6 +1,22 @@
 {
  "history": [
   {
+   "at": "2026-12-08T03:02:24Z",
+   "added": [
+    {
+     "uid": "movie-night-at-balboa",
+     "title": "Movie Night at Balboa",
+     "start": "2026-12-18",
+     "end": "2026-12-18",
+     "time": null,
+     "location": "1207 Upas st. San Diego, CA 92103, US",
+     "url": "https://www.sdicscouting.org/events/movie-night-at-balboa"
+    }
+   ],
+   "removed": [],
+   "changed": []
+  },
+  {
    "at": "2026-12-04T21:31:36Z",
    "added": [
     {

@@ -5,46 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:SDIC Scouting Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:msr-work-party-dec@sdicscouting.org
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-SUMMARY:Mataguay Scout Ranch Work Party
-DESCRIPTION:Mataguay Scout Ranch Work Party\nTrading Post Railing - Carpen
- try\nParticipants:\nScouts (ages 14 and up with parent)\nVenturers\nAdult
-  leaders and volunteers\n(Scouts under 14 will have age appropriate jobs 
- if present)\nProject Focus:\nConstruction and maintenance projects aimed 
- at enhancing camp facilities for Summer Camp & Weekend Programs. Projects
-  will range from small repairs to larger construction tasks.\nProject Obj
- ective:\nComplete the projects listed below to allow for a better experie
- nce for the scouts and families who come to Mataguay Scout Ranch.\nWhy:\n
- Help revitalize Mataguay Scout Camp for the Scouts!\nDetails:\nFor those 
- who wish to spend the night a Casita will be opened\, this is a spot to s
- pend the night and take a hot shower. Food will not be provided by the co
- uncil.\nWhat to Bring:\nFilled out med forms parts A and B\nWater bottle\
- , proper clothing/work clothing\, gloves\nIf spending the night: Food\, c
- amping equipment\, and proper clothing\nTools if you believe they will be
-  helpful for the project\nThis Month's Job Scope:\nAsphalt Work\, Paintin
- g\, and Carpentry\n\nhttps://www.sdicscouting.org/events/msr-work-party-d
- ec
-URL:https://www.sdicscouting.org/events/msr-work-party-dec
-LOCATION:Mataguay Scout Ranch\, 27955 CA-79\, Santa Ysabel\, CA 92076
-END:VEVENT
-BEGIN:VEVENT
-UID:swamp-base-information-meeting@sdicscouting.org
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Swamp Base Information Meeting
-DESCRIPTION:Swamp Base Information Meeting\nFor Scouts and Adult Leaders r
- egistered or interested in the Swamp Base High Adventure Trek\n4:00 PM - 
- 5:30 PM\nMeeting Topics:\nTravel Plan\nPreparation Sessions\nCost\nMerit 
- Badges\nAwards\n\nhttps://www.sdicscouting.org/events/swamp-base-informat
- ion-meeting
-URL:https://www.sdicscouting.org/events/swamp-base-information-meeting
-LOCATION:Atherton Hall\, 1207 Upas Street\, San Diego\, CA 92103
-END:VEVENT
-BEGIN:VEVENT
 UID:personal-management-merit-badge-workshop-20261209@sdicscouting.org
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=America/Los_Angeles:20261209T160000
@@ -161,6 +121,19 @@ DESCRIPTION:High Adventure Permit Seminar\nLearn how to get the permit you
  ttps://www.sdicscouting.org/events/high-adventure-permit-seminar
 URL:https://www.sdicscouting.org/events/high-adventure-permit-seminar
 LOCATION:Atherton Hall\, 1207 Upas Street\, San Diego\, CA 92103
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-night-at-balboa@sdicscouting.org
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Movie Night at Balboa
+DESCRIPTION:Movie Night at Balboa\nCome enjoy a fun Holiday Movie Night at
+  Camp Balboa! Concessions & Trading Post will be open for sncacks and Sco
+ uting Merch! Register today\, no walk-ins!!\n\nhttps://www.sdicscouting.o
+ rg/events/movie-night-at-balboa
+URL:https://www.sdicscouting.org/events/movie-night-at-balboa
+LOCATION:1207 Upas st. San Diego\, CA 92103\, US
 END:VEVENT
 BEGIN:VEVENT
 UID:scout-night-with-gulls-hockey@sdicscouting.org

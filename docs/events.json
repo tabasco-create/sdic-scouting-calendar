@@ -1,26 +1,8 @@
 {
- "checked_at": "2026-12-06T21:21:27Z",
- "updated_at": "2026-12-04T21:31:36Z",
+ "checked_at": "2026-12-08T03:02:24Z",
+ "updated_at": "2026-12-08T03:02:24Z",
  "tracking_since": "2026-10-08T00:46:56Z",
  "events": [
-  {
-   "uid": "msr-work-party-dec",
-   "title": "Mataguay Scout Ranch Work Party",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "time": null,
-   "location": "Mataguay Scout Ranch, 27955 CA-79, Santa Ysabel, CA 92076",
-   "url": "https://www.sdicscouting.org/events/msr-work-party-dec"
-  },
-  {
-   "uid": "swamp-base-information-meeting",
-   "title": "Swamp Base Information Meeting",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": null,
-   "location": "Atherton Hall, 1207 Upas Street, San Diego, CA 92103",
-   "url": "https://www.sdicscouting.org/events/swamp-base-information-meeting"
-  },
   {
    "uid": "personal-management-merit-badge-workshop-20261209",
    "title": "Personal Management MB (1/3)",
@@ -83,6 +65,15 @@
    "time": null,
    "location": "Atherton Hall, 1207 Upas Street, San Diego, CA 92103",
    "url": "https://www.sdicscouting.org/events/high-adventure-permit-seminar"
+  },
+  {
+   "uid": "movie-night-at-balboa",
+   "title": "Movie Night at Balboa",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "time": null,
+   "location": "1207 Upas st. San Diego, CA 92103, US",
+   "url": "https://www.sdicscouting.org/events/movie-night-at-balboa"
   },
   {
    "uid": "scout-night-with-gulls-hockey",
