@@ -5,31 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:SDIC Scouting Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:personal-management-merit-badge-workshop-20261209@sdicscouting.org
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=America/Los_Angeles:20261209T160000
-DTEND;TZID=America/Los_Angeles:20261209T193000
-SUMMARY:Personal Management MB (1/3)
-DESCRIPTION:Personal Management MB\nJA Merit Badge\nScouts map their futur
- e financial goals and how to achieve them through personal finance. After
-  completing all three sessions\, scouts will earn their Personal Manageme
- nt Merit Badge!\nThe JA Scout Merit Badge Workshop Series prepares partic
- ipants to consider income\, savings\, debt\, investing\, insurance\, and 
- budgeting to become real-world ready.\nScouts will earn their Personal Ma
- nagement Merit Badge after completing all three sessions.\nParticipants w
- alk away with an understanding of:\nHow to create a budget\nRelationship 
- between income and cost of living\nImportance of saving\nHow credit and l
- oans work\nBasic fundamentals of investing\nWORKSHOP SESSION DATES\nSessi
- on 1: Workbook\n‍\nWed\, October 28\, 2026 from 4:00-7:30 PM\nSession 2
- : Simulation\nWed\, December 9\, 2026 from 4:00-7:30 PM\nSession 3: Testi
- ng\nScouts will select a 1-hour timeslot for their testing\nsession from 
- the following time windows:\nTues\, February 9\, 2027 from 3:00-6:00 PM\n
- Wed\, February 10\, 2027 10 from 3:00-6:00 PM\n\nhttps://www.sdicscouting
- .org/events/personal-management-merit-badge-workshop
-URL:https://www.sdicscouting.org/events/personal-management-merit-badge-wo
- rkshop
-END:VEVENT
-BEGIN:VEVENT
 UID:roundtable-coastal-sage-20261210@sdicscouting.org
 DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Los_Angeles:20261210T183000
@@ -130,10 +105,10 @@ DTEND;VALUE=DATE:20261219
 SUMMARY:Movie Night at Balboa
 DESCRIPTION:Movie Night at Balboa\nCome enjoy a fun Holiday Movie Night at
   Camp Balboa! Concessions & Trading Post will be open for sncacks and Sco
- uting Merch! Register today\, no walk-ins!!\n\nhttps://www.sdicscouting.o
- rg/events/movie-night-at-balboa
+ uting Merch! Register today\, no walk-ins!\n\nhttps://www.sdicscouting.or
+ g/events/movie-night-at-balboa
 URL:https://www.sdicscouting.org/events/movie-night-at-balboa
-LOCATION:1207 Upas st. San Diego\, CA 92103\, US
+LOCATION:1207 Upas St. San Diego\, CA 92103\, US
 END:VEVENT
 BEGIN:VEVENT
 UID:scout-night-with-gulls-hockey@sdicscouting.org
@@ -347,6 +322,18 @@ LOCATION:San Diego Youth Aquatic Center\, 1750 Fiesta Island Rd\, San Dieg
  o\, CA 92109
 END:VEVENT
 BEGIN:VEVENT
+UID:pinewood-derby@sdicscouting.org
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Pinewood Derby
+DESCRIPTION:Pinewood Derby\nCome out for a fun Pinewood Derby Day! You wil
+ l be able to design and shape your car\, learn speed and alignment basics
+ \, straight tracking and the time machine two-lane test track!\n\nhttps:/
+ /www.sdicscouting.org/events/pinewood-derby
+URL:https://www.sdicscouting.org/events/pinewood-derby
+END:VEVENT
+BEGIN:VEVENT
 UID:search---rescue-merit-badge-weekend@sdicscouting.org
 DTSTAMP:20270123T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -484,6 +471,18 @@ DESCRIPTION:HALTT Session II\nThis 40-hour course prepares unit leaders fo
 URL:https://www.sdicscouting.org/events/haltt-session-2-feb-2027
 LOCATION:Northminster Presbyterian Church\, 4324 Clairemont Mesa Blvd\, Sa
  n Diego\, CA 92122
+END:VEVENT
+BEGIN:VEVENT
+UID:pinewood-derby2@sdicscouting.org
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Pinewood Derby
+DESCRIPTION:Pinewood Derby\nCome out for a fun Pinewood Derby Day! You wil
+ l be able to design and shape your car\, learn speed and alignment basics
+ \, straight tracking and the time machine two-lane test track!\n\nhttps:/
+ /www.sdicscouting.org/events/pinewood-derby2
+URL:https://www.sdicscouting.org/events/pinewood-derby2
 END:VEVENT
 BEGIN:VEVENT
 UID:personal-management-merit-badge-workshop-20270209@sdicscouting.org

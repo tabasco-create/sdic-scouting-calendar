@@ -1,6 +1,50 @@
 {
  "history": [
   {
+   "at": "2026-12-10T04:17:21Z",
+   "added": [
+    {
+     "uid": "pinewood-derby",
+     "title": "Pinewood Derby",
+     "start": "2027-01-16",
+     "end": "2027-01-16",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/pinewood-derby"
+    },
+    {
+     "uid": "pinewood-derby2",
+     "title": "Pinewood Derby",
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/pinewood-derby2"
+    }
+   ],
+   "removed": [],
+   "changed": [
+    {
+     "event": {
+      "uid": "movie-night-at-balboa",
+      "title": "Movie Night at Balboa",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time": null,
+      "location": "1207 Upas St. San Diego, CA 92103, US",
+      "url": "https://www.sdicscouting.org/events/movie-night-at-balboa"
+     },
+     "changes": [
+      {
+       "field": "location",
+       "from": "1207 Upas st. San Diego, CA 92103, US",
+       "to": "1207 Upas St. San Diego, CA 92103, US"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "at": "2026-12-08T03:02:24Z",
    "added": [
     {
