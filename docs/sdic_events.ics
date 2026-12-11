@@ -5,20 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:SDIC Scouting Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:roundtable-coastal-sage-20261210@sdicscouting.org
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Los_Angeles:20261210T183000
-DTEND;TZID=America/Los_Angeles:20261210T200000
-SUMMARY:Coastal Sage Roundtable
-DESCRIPTION:Monthly district meeting for Scouters. Added from the Coastal 
- Sage District page (not listed on the council events page)\; check with y
- our unit leaders if a month is skipped.\n\nhttps://www.sdicscouting.org/l
- eading-scouts/districts/coastal-sage
-URL:https://www.sdicscouting.org/leading-scouts/districts/coastal-sage
-LOCATION:Northminster Presbyterian Church\, 4324 Clairemont Mesa Blvd\, Sa
- n Diego\, CA 92117
-END:VEVENT
-BEGIN:VEVENT
 UID:cope-weekend-2026-9@sdicscouting.org
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211

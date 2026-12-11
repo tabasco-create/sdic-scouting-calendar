@@ -1,17 +1,8 @@
 {
- "checked_at": "2026-12-10T04:17:21Z",
+ "checked_at": "2026-12-11T06:39:51Z",
  "updated_at": "2026-12-10T04:17:21Z",
  "tracking_since": "2026-10-08T00:46:56Z",
  "events": [
-  {
-   "uid": "roundtable-coastal-sage-20261210",
-   "title": "Coastal Sage Roundtable",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "6:30 PM – 8:00 PM",
-   "location": "Northminster Presbyterian Church, 4324 Clairemont Mesa Blvd, San Diego, CA 92117",
-   "url": "https://www.sdicscouting.org/leading-scouts/districts/coastal-sage"
-  },
   {
    "uid": "cope-weekend-2026-9",
    "title": "Project C.O.P.E.",
