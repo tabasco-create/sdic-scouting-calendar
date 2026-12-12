@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-11T06:39:51Z",
- "updated_at": "2026-12-10T04:17:21Z",
+ "checked_at": "2026-12-12T06:36:57Z",
+ "updated_at": "2026-12-12T06:36:57Z",
  "tracking_since": "2026-10-08T00:46:56Z",
  "events": [
   {
@@ -173,6 +173,15 @@
    "time": null,
    "location": "",
    "url": "https://www.sdicscouting.org/events/pinewood-derby"
+  },
+  {
+   "uid": "tiwahe-lodge-induction-experience",
+   "title": "Tiwahe Lodge Induction Experience",
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "time": null,
+   "location": "Camp Balboa, 1207 Upas Street, San Diego, CA 92103",
+   "url": "https://www.sdicscouting.org/events/tiwahe-lodge-induction-experience"
   },
   {
    "uid": "search---rescue-merit-badge-weekend",
