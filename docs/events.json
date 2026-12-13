@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12T06:36:57Z",
+ "checked_at": "2026-12-13T05:16:33Z",
  "updated_at": "2026-12-12T06:36:57Z",
  "tracking_since": "2026-10-08T00:46:56Z",
  "events": [
@@ -11,33 +11,6 @@
    "time": null,
    "location": "Mataguay Scout Ranch, Mataguay Rd, Santa Ysabel, CA 92076",
    "url": "https://www.sdicscouting.org/events/cope-weekend-2026-9"
-  },
-  {
-   "uid": "bb-and-archery-training",
-   "title": "BB and Archery Training",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": null,
-   "location": "",
-   "url": "https://www.sdicscouting.org/events/bb-and-archery-training"
-  },
-  {
-   "uid": "knife-skills-training",
-   "title": "Knife Safety Training",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": null,
-   "location": "Camp Balboa, 1207 Upas St, San Diego CA 92123",
-   "url": "https://www.sdicscouting.org/events/knife-skills-training"
-  },
-  {
-   "uid": "sd-clippers-scout-night",
-   "title": "SD Clippers Scout Night",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": null,
-   "location": "",
-   "url": "https://www.sdicscouting.org/events/sd-clippers-scout-night"
   },
   {
    "uid": "high-adventure-permit-seminar",
