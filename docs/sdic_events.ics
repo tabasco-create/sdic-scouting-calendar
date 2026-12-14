@@ -5,38 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:SDIC Scouting Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:cope-weekend-2026-9@sdicscouting.org
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261214
-SUMMARY:Project C.O.P.E.
-DESCRIPTION:Project C.O.P.E.\nChallenging Outdoor Personal Experience\nC.O
- .P.E. is an acronym for Challenging Outdoor Personal Experience and at Ma
- taguay Scout Ranch\, we have a weekend that will do just that!\nWhether y
- our unit needs help learning how to Communicate\, Plan\, Trust each other
- \, Team-work\, build Leadership\, learn to Make Decisions\, Problem Solve
- \, or just build Self-esteem\, we have a program that will fill your unit
- s needs.\n\nhttps://www.sdicscouting.org/events/cope-weekend-2026-9
-URL:https://www.sdicscouting.org/events/cope-weekend-2026-9
-LOCATION:Mataguay Scout Ranch\, Mataguay Rd\, Santa Ysabel\, CA 92076
-END:VEVENT
-BEGIN:VEVENT
-UID:high-adventure-permit-seminar@sdicscouting.org
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:High Adventure Permit Seminar
-DESCRIPTION:High Adventure Permit Seminar\nLearn how to get the permit you
-  need for regional High Adventure.\nIn this seminar you'll learn:\nWhen a
- nd where a permit is required\nHow to apply (online and in person)\nKey r
- ules and trip planning tips\nOpen to Adult Leaders\, Senior Scouts\, and 
- Venture Scouts!\nThis seminar will not cover the Scouting America High Ad
- venture Bases: Philmont\, Sea Base\, Northern Tier\, or the Summit!\n\nh
- ttps://www.sdicscouting.org/events/high-adventure-permit-seminar
-URL:https://www.sdicscouting.org/events/high-adventure-permit-seminar
-LOCATION:Atherton Hall\, 1207 Upas Street\, San Diego\, CA 92103
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-night-at-balboa@sdicscouting.org
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218

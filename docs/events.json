@@ -1,26 +1,8 @@
 {
- "checked_at": "2026-12-13T05:16:33Z",
+ "checked_at": "2026-12-14T04:27:27Z",
  "updated_at": "2026-12-12T06:36:57Z",
  "tracking_since": "2026-10-08T00:46:56Z",
  "events": [
-  {
-   "uid": "cope-weekend-2026-9",
-   "title": "Project C.O.P.E.",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "time": null,
-   "location": "Mataguay Scout Ranch, Mataguay Rd, Santa Ysabel, CA 92076",
-   "url": "https://www.sdicscouting.org/events/cope-weekend-2026-9"
-  },
-  {
-   "uid": "high-adventure-permit-seminar",
-   "title": "High Adventure Permit Seminar",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": null,
-   "location": "Atherton Hall, 1207 Upas Street, San Diego, CA 92103",
-   "url": "https://www.sdicscouting.org/events/high-adventure-permit-seminar"
-  },
   {
    "uid": "movie-night-at-balboa",
    "title": "Movie Night at Balboa",
