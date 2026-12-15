@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T03:29:03Z",
+ "checked_at": "2026-12-15T11:22:22Z",
  "rule": {
   "nth": 2,
   "weekday": 3,
@@ -7,5 +7,5 @@
   "end": "20:00",
   "location": "Northminster Presbyterian Church, 4324 Clairemont Mesa Blvd, San Diego, CA 92117"
  },
- "page_text_hash": "c5b51a5ea845"
+ "page_text_hash": "e4c03dd5c9e9"
 }
