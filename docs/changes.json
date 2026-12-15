@@ -1,6 +1,31 @@
 {
  "history": [
   {
+   "at": "2026-12-15T10:53:09Z",
+   "added": [],
+   "removed": [
+    {
+     "uid": "personal-management-merit-badge-workshop-20270209",
+     "title": "Personal Management MB (2/3)",
+     "start": "2027-02-09",
+     "end": "2027-02-09",
+     "time": "3:00 PM – 6:00 PM",
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/personal-management-merit-badge-workshop"
+    },
+    {
+     "uid": "personal-management-merit-badge-workshop-20270210",
+     "title": "Personal Management MB (3/3)",
+     "start": "2027-02-10",
+     "end": "2027-02-10",
+     "time": "3:00 PM – 6:00 PM",
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/personal-management-merit-badge-workshop"
+    }
+   ],
+   "changed": []
+  },
+  {
    "at": "2026-12-12T06:36:57Z",
    "added": [
     {

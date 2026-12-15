@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-14T04:27:27Z",
- "updated_at": "2026-12-12T06:36:57Z",
+ "checked_at": "2026-12-15T10:53:09Z",
+ "updated_at": "2026-12-15T10:53:09Z",
  "tracking_since": "2026-10-08T00:46:56Z",
  "events": [
   {
@@ -211,15 +211,6 @@
    "url": "https://www.sdicscouting.org/events/pinewood-derby2"
   },
   {
-   "uid": "personal-management-merit-badge-workshop-20270209",
-   "title": "Personal Management MB (2/3)",
-   "start": "2027-02-09",
-   "end": "2027-02-09",
-   "time": "3:00 PM – 6:00 PM",
-   "location": "",
-   "url": "https://www.sdicscouting.org/events/personal-management-merit-badge-workshop"
-  },
-  {
    "uid": "campmaster-training",
    "title": "Campmaster Training",
    "start": "2027-02-10",
@@ -227,15 +218,6 @@
    "time": null,
    "location": "Atherton Hall, Scouting America, 1207 Upas St, San Diego, CA 92103, USA",
    "url": "https://www.sdicscouting.org/events/campmaster-training"
-  },
-  {
-   "uid": "personal-management-merit-badge-workshop-20270210",
-   "title": "Personal Management MB (3/3)",
-   "start": "2027-02-10",
-   "end": "2027-02-10",
-   "time": "3:00 PM – 6:00 PM",
-   "location": "",
-   "url": "https://www.sdicscouting.org/events/personal-management-merit-badge-workshop"
   },
   {
    "uid": "roundtable-coastal-sage-20270211",
