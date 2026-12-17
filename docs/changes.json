@@ -1,6 +1,76 @@
 {
  "history": [
   {
+   "at": "2026-12-17T18:30:08Z",
+   "added": [
+    {
+     "uid": "cub-leader-position-specific-training",
+     "title": "Cub Leader Position Specific Training",
+     "start": "2027-01-23",
+     "end": "2027-01-23",
+     "time": null,
+     "location": "County Offices 649 West Mission Ave, Escondido CA 92025",
+     "url": "https://www.sdicscouting.org/events/cub-leader-position-specific-training"
+    },
+    {
+     "uid": "cub-scout-position-specific-training",
+     "title": "Cub Leader Position Specific Training",
+     "start": "2027-01-31",
+     "end": "2027-01-31",
+     "time": null,
+     "location": "1207 Upas Street, San Diego, CA 92103",
+     "url": "https://www.sdicscouting.org/events/cub-scout-position-specific-training"
+    },
+    {
+     "uid": "programming-merit-badge-at-ucsd",
+     "title": "Programming Merit Badge",
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "time": null,
+     "location": "UCSD — Computer Science and Engineering (CSE) Building, 3235 Voigt Dr, La Jolla, CA 92093",
+     "url": "https://www.sdicscouting.org/events/programming-merit-badge-at-ucsd"
+    },
+    {
+     "uid": "cub-scout-leaders-baloo",
+     "title": "BALOO",
+     "start": "2027-02-27",
+     "end": "2027-02-28",
+     "time": null,
+     "location": "Oakoasis County Preserve, 12620 Wildcat Canyon Rd, Lakeside, CA 92040, USA",
+     "url": "https://www.sdicscouting.org/events/cub-scout-leaders-baloo"
+    },
+    {
+     "uid": "cub-leader-position-specific-training-april",
+     "title": "Cub Leader Position Specific Training",
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "time": null,
+     "location": "County Offices 649 West Mission Ave, Escondido CA 92025",
+     "url": "https://www.sdicscouting.org/events/cub-leader-position-specific-training-april"
+    },
+    {
+     "uid": "cub-leader-position-specific-training-september",
+     "title": "Cub Leader Position Specific Training",
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "time": null,
+     "location": "County Offices 649 West Mission Ave, Escondido CA 92025",
+     "url": "https://www.sdicscouting.org/events/cub-leader-position-specific-training-september"
+    },
+    {
+     "uid": "cub-leader-position-specific-training-october",
+     "title": "Cub Leader Position Specific Training",
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "time": null,
+     "location": "County Offices 649 West Mission Ave, Escondido CA 92025",
+     "url": "https://www.sdicscouting.org/events/cub-leader-position-specific-training-october"
+    }
+   ],
+   "removed": [],
+   "changed": []
+  },
+  {
    "at": "2026-12-15T10:53:09Z",
    "added": [],
    "removed": [

@@ -279,6 +279,23 @@ URL:https://www.sdicscouting.org/events/search---rescue-merit-badge-weeken
 LOCATION:Mataguay Scout Ranch\, 27955 CA-79\, Santa Ysabel\, CA 92076
 END:VEVENT
 BEGIN:VEVENT
+UID:cub-leader-position-specific-training@sdicscouting.org
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Cub Leader Position Specific Training
+DESCRIPTION:Cub Leader Position Specific Training\nCLST\nIf you’re a new
+  Cub Scout Leader\, or if you’re an experienced leader who is taking on
+  a new position\, these courses are for you! Cub Scout Leader Training wi
+ ll show you everything you need to know\, to get started\, about Cub Scou
+ ting\, your particular role and responsibilities\, and the resources avai
+ lable to help ensure your success.\n\nhttps://www.sdicscouting.org/events
+ /cub-leader-position-specific-training
+URL:https://www.sdicscouting.org/events/cub-leader-position-specific-train
+ ing
+LOCATION:County Offices 649 West Mission Ave\, Escondido CA 92025
+END:VEVENT
+BEGIN:VEVENT
 UID:bird-study-mb-day@sdicscouting.org
 DTSTAMP:20270130T000000Z
 DTSTART;VALUE=DATE:20270130
@@ -297,6 +314,23 @@ DESCRIPTION:Bird Study MB Day\nEarn your bird study merit badge at the Liv
 URL:https://www.sdicscouting.org/events/bird-study-mb-day
 LOCATION:Living Coast Discovery Center\, 1000 Gunpowder Point Dr PARKING\,
   Chula Vista\, CA 91910
+END:VEVENT
+BEGIN:VEVENT
+UID:cub-scout-position-specific-training@sdicscouting.org
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Cub Leader Position Specific Training
+DESCRIPTION:Cub Leader Position Specific Training\nCome attend the Foothil
+ ls Cub Scout Position Specific Training!\nPrerequisites: SC0-800 Hazardou
+ s Weather Training and Safeguarding Youth Training\nBring your Den Leader
+  Guide\, Cub Scout Leader Book\, Field Uniform or Activity/Unit Shirt\, C
+ omfortable close-toed shoes\, a hat\, and completed Annual Health and Med
+ ical Forms A & B\n\nhttps://www.sdicscouting.org/events/cub-scout-positio
+ n-specific-training
+URL:https://www.sdicscouting.org/events/cub-scout-position-specific-traini
+ ng
+LOCATION:1207 Upas Street\, San Diego\, CA 92103
 END:VEVENT
 BEGIN:VEVENT
 UID:spring-personal-management-merit-badge-workshop-20270201@sdicscouting.
@@ -342,6 +376,59 @@ DESCRIPTION:HALTT Session I\nThis 40-hour course prepares unit leaders for
 URL:https://www.sdicscouting.org/events/haltt-session-1-feb-2027
 LOCATION:Atherton Hall\, Scouting America\, 1207 Upas St\, San Diego\, CA 
  92103\, USA
+END:VEVENT
+BEGIN:VEVENT
+UID:programming-merit-badge-at-ucsd@sdicscouting.org
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Programming Merit Badge
+DESCRIPTION:Programming Merit Badge\nPresented by ACM at UCSD\nWelcome to 
+ the Programming Merit Badge\, presented by ACM at UCSD held on Saturday\,
+  Feb. 6th from 8:45 AM to 4:00 PM! Please read through and every part of 
+ this document. If you have any questions\, please feel free to contact us
+  by email at\noutreach@acmucsd.org\n.\nPrerequisites\nThe Programming Mer
+ it Badge requires that all participants have watched the digital safety v
+ ideo as a prerequisite. Those videos are linked here:\nhttps://www.scouti
+ ng.org/training/youth/scouts-bsa/.\nClick on the button that looks like t
+ he icon below to view the video.\nYour Scout will not be allowed entrance
+  to the event without the above documentation.\nYou may write "deny" on t
+ he media release form\, but you must still put your contact information o
+ n the form. You may not waive the liability form. The forms have been att
+ ached for your convenience.\nItems to Bring\nBlue Card signed by your uni
+ t leader (Merit badge requirement).\nOne completed liability form (Requir
+ ed Documentation).\nOne completed media release form (Required Documentat
+ ion).\nClass A Uniform\nPacked lunch or money to buy lunch\nA writing ute
+ nsil\nWater bottle (Optional)\nParking\nPlease park in the Hopkins Parkin
+ g Structure in visitor or V spots (marked by a V on the lines of the park
+ ing space). We will have volunteers waiting at the bottom floor of the pa
+ rking garage helping to direct and guide participants to the CSE Building
+ .\n‍\nHopkins Parking Structure Address: 9800 Hopkins Dr\, La Jolla\, C
+ A 92093\n‍\nPlease keep in mind that\nACM at UCSD is not responsible fo
+ r any fees that you pay or may incur for parking.\nTrolley\nIf you would 
+ like to take the trolley\, the stop at UCSD’s campus is “\nUC San Die
+ go Central Campus\n”. From there\, you can use Google Maps or Apple Map
+ s to navigate to the CSE Building\, again this address:\n3235 Voigt Dr\, 
+ La Jolla\, CA 92093\n. We will have volunteers near the building on the s
+ treet.\nCheck-in\nPlease note that\neveryone should arrive by 9 AM\nfor c
+ heck-in. As there is a lot to cover in the lesson\, it is\nvery important
+ \nthat you\nshow up on time. Check-in will be at the front of the Compute
+ r Science and Engineering building.\nDuring check-in\, we will verify you
+ r contact information as well as make sure that you have completed the fo
+ llowing\nRequired Documentation.\nLunch\nUnfortunately\, lunch will not b
+ e provided. Please have your Scout bring their own lunch. There are food 
+ options available nearby at Price Center. However\, due to potential wait
+  times\, it would be better advised for Scouts to bring their own food.\n
+ ‍\nThank you so much for participating in this workshop presented by AC
+ M at UCSD and thank you for your continued patience and cooperation with 
+ us. Again\, if you have any questions or concerns in the meantime\, pleas
+ e feel free to direct them to outreach@acmucsd.org. We look forward to wo
+ rking with and seeing you at the workshop!\nLimited Enrollment to 70 scou
+ ts! — Free Event\n\nhttps://www.sdicscouting.org/events/programming-me
+ rit-badge-at-ucsd
+URL:https://www.sdicscouting.org/events/programming-merit-badge-at-ucsd
+LOCATION:UCSD — Computer Science and Engineering (CSE) Building\, 3235 V
+ oigt Dr\, La Jolla\, CA 92093
 END:VEVENT
 BEGIN:VEVENT
 UID:msr-work-party-feb@sdicscouting.org
@@ -512,6 +599,29 @@ DESCRIPTION:HALTT Session III\nThis 40-hour course prepares unit leaders f
 URL:https://www.sdicscouting.org/events/haltt-session-3-feb-2027
 LOCATION:Mataguay Scout Ranch\, Mataguay Rd\, Santa Ysabel\, CA 92070\, US
  A
+END:VEVENT
+BEGIN:VEVENT
+UID:cub-scout-leaders-baloo@sdicscouting.org
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:BALOO
+DESCRIPTION:BALOO\nBasic Adult Leader Outdoor Orientation\nThis one-and-a-
+ half day course is designed as an introduction to the Cub Scout outdoor p
+ rogram for leaders interested in adding a camping component to their Pack
+  activities. BALOO training consists of an online pre-requisite component
+  in addition to an overnight hands on practical. BSA’s Cub Scout level 
+ camping policies will be taught along with the discovery of the necessary
+  tools to help units carry out a successful camping experience. Completio
+ n of this course is mandatory for a MINIMUM OF ONE adult on a Pack overni
+ ghter.\nParticipants will be camping overnight on Saturday and should bri
+ ng tent\, overnight sleeping supplies\, chair\, compass\, Field uniform a
+ nd activity/unit t-shirt recommended\; please wear comfortable closed toe
+  shoes & hat. Your classroom is the outdoors.\n\nhttps://www.sdicscouting
+ .org/events/cub-scout-leaders-baloo
+URL:https://www.sdicscouting.org/events/cub-scout-leaders-baloo
+LOCATION:Oakoasis County Preserve\, 12620 Wildcat Canyon Rd\, Lakeside\, C
+ A 92040\, USA
 END:VEVENT
 BEGIN:VEVENT
 UID:muti-sport-merit-badge-day@sdicscouting.org
@@ -889,6 +999,23 @@ DESCRIPTION:Project C.O.P.E.\nChallenging Outdoor Personal Experience\nC.O
  s needs.\n\nhttps://www.sdicscouting.org/events/cope-weekend-2027-4
 URL:https://www.sdicscouting.org/events/cope-weekend-2027-4
 LOCATION:Mataguay Scout Ranch\, 27955 CA-79\, Santa Ysabel\, CA 92076
+END:VEVENT
+BEGIN:VEVENT
+UID:cub-leader-position-specific-training-april@sdicscouting.org
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Cub Leader Position Specific Training
+DESCRIPTION:Cub Leader Position Specific Training\nCLST\nIf you’re a new
+  Cub Scout Leader\, or if you’re an experienced leader who is taking on
+  a new position\, these courses are for you! Cub Scout Leader Training wi
+ ll show you everything you need to know\, to get started\, about Cub Scou
+ ting\, your particular role and responsibilities\, and the resources avai
+ lable to help ensure your success.\n\nhttps://www.sdicscouting.org/events
+ /cub-leader-position-specific-training-april
+URL:https://www.sdicscouting.org/events/cub-leader-position-specific-train
+ ing-april
+LOCATION:County Offices 649 West Mission Ave\, Escondido CA 92025
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-apr-unit-backpacking@sdicscouting.org
@@ -1764,6 +1891,23 @@ LOCATION:Mataguay Scout Ranch\, Mataguay Rd\, Santa Ysabel\, CA 92070\, US
  A
 END:VEVENT
 BEGIN:VEVENT
+UID:cub-leader-position-specific-training-september@sdicscouting.org
+DTSTAMP:20270925T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Cub Leader Position Specific Training
+DESCRIPTION:Cub Leader Position Specific Training\nCLST\nIf you’re a new
+  Cub Scout Leader\, or if you’re an experienced leader who is taking on
+  a new position\, these courses are for you! Cub Scout Leader Training wi
+ ll show you everything you need to know\, to get started\, about Cub Scou
+ ting\, your particular role and responsibilities\, and the resources avai
+ lable to help ensure your success.\n\nhttps://www.sdicscouting.org/events
+ /cub-leader-position-specific-training-september
+URL:https://www.sdicscouting.org/events/cub-leader-position-specific-train
+ ing-september
+LOCATION:County Offices 649 West Mission Ave\, Escondido CA 92025
+END:VEVENT
+BEGIN:VEVENT
 UID:cope-weekend-2027-10@sdicscouting.org
 DTSTAMP:20271008T000000Z
 DTSTART;VALUE=DATE:20271008
@@ -1858,6 +2002,23 @@ DESCRIPTION:First Aid\, Adult CPR\, and AED\nTopics include:\nAdult CPR an
  www.sdicscouting.org/events/first-aid-adult-cpr-and-aed-oct-2027
 URL:https://www.sdicscouting.org/events/first-aid-adult-cpr-and-aed-oct-20
  27
+END:VEVENT
+BEGIN:VEVENT
+UID:cub-leader-position-specific-training-october@sdicscouting.org
+DTSTAMP:20271016T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Cub Leader Position Specific Training
+DESCRIPTION:Cub Leader Position Specific Training\nCLST\nIf you’re a new
+  Cub Scout Leader\, or if you’re an experienced leader who is taking on
+  a new position\, these courses are for you! Cub Scout Leader Training wi
+ ll show you everything you need to know\, to get started\, about Cub Scou
+ ting\, your particular role and responsibilities\, and the resources avai
+ lable to help ensure your success.\n\nhttps://www.sdicscouting.org/events
+ /cub-leader-position-specific-training-october
+URL:https://www.sdicscouting.org/events/cub-leader-position-specific-train
+ ing-october
+LOCATION:County Offices 649 West Mission Ave\, Escondido CA 92025
 END:VEVENT
 BEGIN:VEVENT
 UID:wilderness-and-remote-first-aid-oct-2027@sdicscouting.org
