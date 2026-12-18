@@ -70,10 +70,9 @@ DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261231
 SUMMARY:American Red Cross Lifeguard Class
-DESCRIPTION:American Red Cross Lifeguard Class\nSave the Date\nMore detail
- s to come soon!\nIf you have any questions please contact Johnathon Hall 
- at\njohnathon.hall@scouting.org\nor call (619) 298-6121\n\nhttps://www.sd
- icscouting.org/events/american-red-cross-lifeguard-class-2026
+DESCRIPTION:American Red Cross Lifeguard Class\nSave the Date\nCANCELED\n\
+ nhttps://www.sdicscouting.org/events/american-red-cross-lifeguard-class-2
+ 026
 URL:https://www.sdicscouting.org/events/american-red-cross-lifeguard-class
  -2026
 END:VEVENT
@@ -820,18 +819,16 @@ DTSTAMP:20270320T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Rancho Mesa Range Day
-DESCRIPTION:Rancho Mesa Range Day\nRM Range Day\n‍\nSave the Date - Regi
- stration Coming Soon!\nRancho Mesa Range Day\nSaturday\, March 20\, 8:30 
- am- 2 pm\n‍\nCamp Balboa\n1207 Upas St.\, San Diego\, CA 92103\nSession
-  1 @ 8:30 am-11 am\nSession 2 @ 11:30 am-2 pm\n‍\nActivities include Ar
- chery\, BB and other fun activities.  Scouts will have the opportunity t
- o earn the Archery Adventure and BB Gun Adventure.\nAll activities are de
- signed for Lions - Webelos (ages 5-10)\n‍\nRegistration is limited to\n
- 48\nscouts\n‍\nCost:\n$15 for 1 youth\, no fee for adults\n‍\nScouts 
- wishing to participate in Archery and/or BBs\nMUST\nattend the safety tra
- ining at the beginning of each session\nLunch is NOT included. You may br
- ing a sack lunch\nFamilies must pre-register. NO WALK-IN'S.\n\nhttps://ww
- w.sdicscouting.org/events/rancho-mesa-range-day
+DESCRIPTION:Rancho Mesa Range Day\nSave the Date\nSaturday\, March 20\, 8:
+ 30 am- 2 pm\n‍\nSession 1 @ 8:30 am - 11 am\nSession 2 @ 11:30 am -2 pm
+ \nActivities include Archery\, BB and other fun activities.  Scouts will
+  have the opportunity to earn the Archery Adventure and BB Gun Adventure.
+ \nAll activities are designed for Lions - Webelos (ages 5-10)\n‍\nCost:
+ \n$35 for 1 youth\, no fee for adults\nRegistration is limited to\n48\nsc
+ outs\nScouts wishing to participate in Archery and/or BBs\nMUST\nattend t
+ he safety training at the beginning of each session.\nLunch is NOT includ
+ ed. You may bring a sack lunch.\nFamilies must pre-register. NO WALK-IN'S
+ .\n\nhttps://www.sdicscouting.org/events/rancho-mesa-range-day
 URL:https://www.sdicscouting.org/events/rancho-mesa-range-day
 LOCATION:Camp Balboa\, 1207 Upas St.\, San Diego\, CA 92103
 END:VEVENT
