@@ -1,6 +1,77 @@
 {
  "history": [
   {
+   "at": "2026-12-19T17:41:38Z",
+   "added": [
+    {
+     "uid": "honor-guard-training",
+     "title": "Honor Guard Training",
+     "start": "2027-01-31",
+     "end": "2027-01-31",
+     "time": null,
+     "location": "Camp Balboa, San Diego-Imperial Council, Scouting America, 1207 Upas St, San Diego, CA 92103, USA",
+     "url": "https://www.sdicscouting.org/events/honor-guard-training"
+    },
+    {
+     "uid": "pbr-velocity-tour",
+     "title": "PBR: Velocity Tour",
+     "start": "2027-02-05",
+     "end": "2027-02-05",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/pbr-velocity-tour"
+    },
+    {
+     "uid": "san-diego-fc-scout-night",
+     "title": "San Diego FC Scout Night",
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "time": null,
+     "location": "Snapdragon Stadium, 2101 Stadium Wy, San Diego, CA 92108",
+     "url": "https://www.sdicscouting.org/events/san-diego-fc-scout-night"
+    }
+   ],
+   "removed": [],
+   "changed": [
+    {
+     "event": {
+      "uid": "cub-scout-leaders-baloo",
+      "title": "BALOO",
+      "start": "2027-02-27",
+      "end": "2027-02-28",
+      "time": null,
+      "location": "1700 La Honda Dr, Escondido, CA 92027",
+      "url": "https://www.sdicscouting.org/events/cub-scout-leaders-baloo"
+     },
+     "changes": [
+      {
+       "field": "location",
+       "from": "Oakoasis County Preserve, 12620 Wildcat Canyon Rd, Lakeside, CA 92040, USA",
+       "to": "1700 La Honda Dr, Escondido, CA 92027"
+      }
+     ]
+    },
+    {
+     "event": {
+      "uid": "cub-scout-leaders-baloo-foothills",
+      "title": "BALOO",
+      "start": "2027-02-27",
+      "end": "2027-02-28",
+      "time": null,
+      "location": "Oakoasis County Preserve, 12620 Wildcat Canyon Road, Lakeside, CA 92040, USA",
+      "url": "https://www.sdicscouting.org/events/cub-scout-leaders-baloo-foothills"
+     },
+     "changes": [
+      {
+       "field": "location",
+       "from": "",
+       "to": "Oakoasis County Preserve, 12620 Wildcat Canyon Road, Lakeside, CA 92040, USA"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "at": "2026-12-17T18:30:08Z",
    "added": [
     {

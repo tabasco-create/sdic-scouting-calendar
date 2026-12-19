@@ -1,17 +1,8 @@
 {
- "checked_at": "2026-12-18T18:12:06Z",
- "updated_at": "2026-12-17T18:30:08Z",
+ "checked_at": "2026-12-19T17:41:38Z",
+ "updated_at": "2026-12-19T17:41:38Z",
  "tracking_since": "2026-10-08T00:46:56Z",
  "events": [
-  {
-   "uid": "movie-night-at-balboa",
-   "title": "Movie Night at Balboa",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "time": null,
-   "location": "1207 Upas St. San Diego, CA 92103, US",
-   "url": "https://www.sdicscouting.org/events/movie-night-at-balboa"
-  },
   {
    "uid": "scout-night-with-gulls-hockey",
    "title": "Scout Night with Gulls Hockey",
@@ -175,6 +166,15 @@
    "url": "https://www.sdicscouting.org/events/cub-scout-position-specific-training"
   },
   {
+   "uid": "honor-guard-training",
+   "title": "Honor Guard Training",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "time": null,
+   "location": "Camp Balboa, San Diego-Imperial Council, Scouting America, 1207 Upas St, San Diego, CA 92103, USA",
+   "url": "https://www.sdicscouting.org/events/honor-guard-training"
+  },
+  {
    "uid": "spring-personal-management-merit-badge-workshop-20270201",
    "title": "Personal Management MB (1/4)",
    "start": "2027-02-01",
@@ -191,6 +191,15 @@
    "time": null,
    "location": "Atherton Hall, Scouting America, 1207 Upas St, San Diego, CA 92103, USA",
    "url": "https://www.sdicscouting.org/events/haltt-session-1-feb-2027"
+  },
+  {
+   "uid": "pbr-velocity-tour",
+   "title": "PBR: Velocity Tour",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "time": null,
+   "location": "",
+   "url": "https://www.sdicscouting.org/events/pbr-velocity-tour"
   },
   {
    "uid": "haltt-session-2-feb-2027",
@@ -288,7 +297,7 @@
    "start": "2027-02-27",
    "end": "2027-02-28",
    "time": null,
-   "location": "Oakoasis County Preserve, 12620 Wildcat Canyon Rd, Lakeside, CA 92040, USA",
+   "location": "1700 La Honda Dr, Escondido, CA 92027",
    "url": "https://www.sdicscouting.org/events/cub-scout-leaders-baloo"
   },
   {
@@ -297,7 +306,7 @@
    "start": "2027-02-27",
    "end": "2027-02-28",
    "time": null,
-   "location": "",
+   "location": "Oakoasis County Preserve, 12620 Wildcat Canyon Road, Lakeside, CA 92040, USA",
    "url": "https://www.sdicscouting.org/events/cub-scout-leaders-baloo-foothills"
   },
   {
@@ -470,6 +479,15 @@
    "time": null,
    "location": "County Offices 649 West Mission Ave, Escondido CA 92025",
    "url": "https://www.sdicscouting.org/events/cub-leader-position-specific-training-april"
+  },
+  {
+   "uid": "san-diego-fc-scout-night",
+   "title": "San Diego FC Scout Night",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "time": null,
+   "location": "Snapdragon Stadium, 2101 Stadium Wy, San Diego, CA 92108",
+   "url": "https://www.sdicscouting.org/events/san-diego-fc-scout-night"
   },
   {
    "uid": "2027-apr-unit-backpacking",

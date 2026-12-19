@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:SDIC Scouting Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:movie-night-at-balboa@sdicscouting.org
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Movie Night at Balboa
-DESCRIPTION:Movie Night at Balboa\nCome enjoy a fun Holiday Movie Night at
-  Camp Balboa! Concessions & Trading Post will be open for sncacks and Sco
- uting Merch! Register today\, no walk-ins!\n\nhttps://www.sdicscouting.or
- g/events/movie-night-at-balboa
-URL:https://www.sdicscouting.org/events/movie-night-at-balboa
-LOCATION:1207 Upas St. San Diego\, CA 92103\, US
-END:VEVENT
-BEGIN:VEVENT
 UID:scout-night-with-gulls-hockey@sdicscouting.org
 DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261219
@@ -315,6 +302,22 @@ LOCATION:Living Coast Discovery Center\, 1000 Gunpowder Point Dr PARKING\,
   Chula Vista\, CA 91910
 END:VEVENT
 BEGIN:VEVENT
+UID:honor-guard-training@sdicscouting.org
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Honor Guard Training
+DESCRIPTION:Honor Guard Training\nHONOR — SERVICE — COMMITMENT\nThis t
+ raining will cover history and etiquette\, indoor and outdoor flag ceremo
+ nies\, flag retirement and more.\nTraining is open to all registered Scou
+ ts and Adults.\n1-4pm\, Snacks provided\, Cost is $10 a person.\nContact\
+ n: Alex Bedoya\,\nkhanito@aol.com\n\nhttps://www.sdicscouting.org/events/
+ honor-guard-training
+URL:https://www.sdicscouting.org/events/honor-guard-training
+LOCATION:Camp Balboa\, San Diego-Imperial Council\, Scouting America\, 120
+ 7 Upas St\, San Diego\, CA 92103\, USA
+END:VEVENT
+BEGIN:VEVENT
 UID:cub-scout-position-specific-training@sdicscouting.org
 DTSTAMP:20270131T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -375,6 +378,24 @@ DESCRIPTION:HALTT Session I\nThis 40-hour course prepares unit leaders for
 URL:https://www.sdicscouting.org/events/haltt-session-1-feb-2027
 LOCATION:Atherton Hall\, Scouting America\, 1207 Upas St\, San Diego\, CA 
  92103\, USA
+END:VEVENT
+BEGIN:VEVENT
+UID:pbr-velocity-tour@sdicscouting.org
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:PBR: Velocity Tour
+DESCRIPTION:PBR: Velocity Tour\nBull Riding\nExclusive Ticket Offer for Sc
+ outs!\n‍\nEDGE OF YOUR SEAT ACTION\nA dynamic showcase that brings toge
+ ther emerging skill and established prowess\, creating an electrifying fu
+ sion of raw talent and seasoned greatness.\nGet ready for an adrenaline-c
+ harged spectacle that'll have you at the edge of your seat! Experience th
+ e thrill as rising stars\, budding talents\, and legendary bull riders fa
+ ce off against incredible animal athletes in a heart-pounding whirlwind o
+ f pure excitement. It's a relentless showcase of raw skill\, courage\, an
+ d sheer determination that'll leave you breathless!\n\nhttps://www.sdicsc
+ outing.org/events/pbr-velocity-tour
+URL:https://www.sdicscouting.org/events/pbr-velocity-tour
 END:VEVENT
 BEGIN:VEVENT
 UID:programming-merit-badge-at-ucsd@sdicscouting.org
@@ -619,8 +640,7 @@ DESCRIPTION:BALOO\nBasic Adult Leader Outdoor Orientation\nThis one-and-a-
   shoes & hat. Your classroom is the outdoors.\n\nhttps://www.sdicscouting
  .org/events/cub-scout-leaders-baloo
 URL:https://www.sdicscouting.org/events/cub-scout-leaders-baloo
-LOCATION:Oakoasis County Preserve\, 12620 Wildcat Canyon Rd\, Lakeside\, C
- A 92040\, USA
+LOCATION:1700 La Honda Dr\, Escondido\, CA 92027
 END:VEVENT
 BEGIN:VEVENT
 UID:muti-sport-merit-badge-day@sdicscouting.org
@@ -660,6 +680,8 @@ DESCRIPTION:BALOO\nBasic Adult Leader Outdoor Orientation\nBasic Adult Lea
  ic Training\, the online BALOO Training\, Hazardous Weather Training\n\nh
  ttps://www.sdicscouting.org/events/cub-scout-leaders-baloo-foothills
 URL:https://www.sdicscouting.org/events/cub-scout-leaders-baloo-foothills
+LOCATION:Oakoasis County Preserve\, 12620 Wildcat Canyon Road\, Lakeside\,
+  CA 92040\, USA
 END:VEVENT
 BEGIN:VEVENT
 UID:haltt-session-4-mar-water-2027@sdicscouting.org
@@ -1038,6 +1060,25 @@ DESCRIPTION:Unit Backpack Training\nUNIT BACKPACK TRAINING for Troops (NOT
  g
 URL:https://www.sdicscouting.org/events/2027-apr-unit-backpacking
 LOCATION:Mataguay Scout Ranch\, 27955 CA-79\, Santa Ysabel\, CA 92079
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-fc-scout-night@sdicscouting.org
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:San Diego FC Scout Night
+DESCRIPTION:San Diego FC Scout Night\nSan Diego FC’s next\nScout Day\nis
+  scheduled for\nSunday\, April 11\, 2027\, at 4:00 PM\nat Snapdragon Stad
+ ium against the Portland Timbers.\nKid-focused FanFest:\nPre-match activi
+ ties geared toward kids outside the stadium.\nStadium family perks:\nSnap
+ dragon Stadium features a south-side Family Zone with soft play & kids m
+ erchandise.\nQuick Tips for Families\n‍\nArrive early:\nGiveaways and p
+ re-game activities tend to fill up fast.\n‍\nPlan for noise & sun:\nBri
+ ng ear protection for younger kids and prepare for a sunny day.\n‍\nPac
+ k for stadium rules:\nExpect cashless concessions and clear-bag policies.
+ \n\nhttps://www.sdicscouting.org/events/san-diego-fc-scout-night
+URL:https://www.sdicscouting.org/events/san-diego-fc-scout-night
+LOCATION:Snapdragon Stadium\, 2101 Stadium Wy\, San Diego\, CA 92108
 END:VEVENT
 BEGIN:VEVENT
 UID:oa-induction-weekend-1-2027@sdicscouting.org
@@ -2078,21 +2119,6 @@ LOCATION:Northminster Presbyterian Church\, 4324 Clairemont Mesa Blvd\, Sa
  n Diego\, CA 92117
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-tiwahe-lodge-fellowship@sdicscouting.org
-DTSTAMP:20271112T000000Z
-DTSTART;VALUE=DATE:20271112
-DTEND;VALUE=DATE:20271115
-SUMMARY:2027 Tiwahe Lodge Fellowship
-DESCRIPTION:2027 Tiwahe Lodge Fellowship\nLodge Fellowship is an annual ev
- ent for all Arrowmen of Tiwahe Lodge. We hold an annual Fall Fellowship\,
-  this year’s agenda is packed with fun activities and training.\n2027 T
- iwahe Lodge Fellowship will be held November 12-14 at Camp Balboa. Join u
- s for Training\, Activities\, and Fellowship!\n\nhttps://www.sdicscouting
- .org/events/2027-tiwahe-lodge-fellowship
-URL:https://www.sdicscouting.org/events/2027-tiwahe-lodge-fellowship
-LOCATION:Camp Balboa\, 1207 Upas Street\, San Diego\, CA 92103
-END:VEVENT
-BEGIN:VEVENT
 UID:cope-weekend-2027-11@sdicscouting.org
 DTSTAMP:20271112T000000Z
 DTSTART;VALUE=DATE:20271112
@@ -2107,6 +2133,21 @@ DESCRIPTION:Project C.O.P.E.\nChallenging Outdoor Personal Experience\nC.O
  s needs.\n\nhttps://www.sdicscouting.org/events/cope-weekend-2027-11
 URL:https://www.sdicscouting.org/events/cope-weekend-2027-11
 LOCATION:Mataguay Scout Ranch\, 27955 CA-79\, Santa Ysabel\, CA 92076
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tiwahe-lodge-fellowship@sdicscouting.org
+DTSTAMP:20271112T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:2027 Tiwahe Lodge Fellowship
+DESCRIPTION:2027 Tiwahe Lodge Fellowship\nLodge Fellowship is an annual ev
+ ent for all Arrowmen of Tiwahe Lodge. We hold an annual Fall Fellowship\,
+  this year’s agenda is packed with fun activities and training.\n2027 T
+ iwahe Lodge Fellowship will be held November 12-14 at Camp Balboa. Join u
+ s for Training\, Activities\, and Fellowship!\n\nhttps://www.sdicscouting
+ .org/events/2027-tiwahe-lodge-fellowship
+URL:https://www.sdicscouting.org/events/2027-tiwahe-lodge-fellowship
+LOCATION:Camp Balboa\, 1207 Upas Street\, San Diego\, CA 92103
 END:VEVENT
 BEGIN:VEVENT
 UID:haltt-recert-2-2027@sdicscouting.org
