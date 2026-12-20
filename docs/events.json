@@ -1,17 +1,8 @@
 {
- "checked_at": "2026-12-19T17:41:38Z",
+ "checked_at": "2026-12-20T17:50:25Z",
  "updated_at": "2026-12-19T17:41:38Z",
  "tracking_since": "2026-10-08T00:46:56Z",
  "events": [
-  {
-   "uid": "scout-night-with-gulls-hockey",
-   "title": "Scout Night with Gulls Hockey",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": null,
-   "location": "",
-   "url": "https://www.sdicscouting.org/events/scout-night-with-gulls-hockey"
-  },
   {
    "uid": "first-aid-merit-badge-day",
    "title": "First Aid MB Day",
