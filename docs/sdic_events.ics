@@ -5,22 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:SDIC Scouting Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:first-aid-merit-badge-day@sdicscouting.org
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:First Aid MB Day
-DESCRIPTION:First Aid MB Day\nFirst Aid Merit Badge\nCheck in starts:\n8:5
- 0am\nClass runs\n: 9:00am - 3:45pm\nPick up:\n3:45pm - 4:00pm\nDesigned f
- or\nages 11-17.\nScouts will have the opportunity to earn the\nFirst Aid 
- Merit Badge\n‍\nCost\n: $65 | $20 per day for early check-in and late c
- heck-out: 8:30am - 5:00pm\nLunch is NOT included. You may bring a sack lu
- nch. Youth must be pre-registered. NO WALK-IN'S.\n\nhttps://www.sdicscout
- ing.org/events/first-aid-merit-badge-day
-URL:https://www.sdicscouting.org/events/first-aid-merit-badge-day
-LOCATION:1207 Upas st. San Diego\, CA 92103\, US
-END:VEVENT
-BEGIN:VEVENT
 UID:emergency-preparedness-safety-mb@sdicscouting.org
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261222

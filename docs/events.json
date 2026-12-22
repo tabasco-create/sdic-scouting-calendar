@@ -1,17 +1,8 @@
 {
- "checked_at": "2026-12-21T21:43:10Z",
+ "checked_at": "2026-12-22T19:57:17Z",
  "updated_at": "2026-12-19T17:41:38Z",
  "tracking_since": "2026-10-08T00:46:56Z",
  "events": [
-  {
-   "uid": "first-aid-merit-badge-day",
-   "title": "First Aid MB Day",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "time": null,
-   "location": "1207 Upas st. San Diego, CA 92103, US",
-   "url": "https://www.sdicscouting.org/events/first-aid-merit-badge-day"
-  },
   {
    "uid": "emergency-preparedness-safety-mb",
    "title": "Emergency Preparedness & Safety MB",
