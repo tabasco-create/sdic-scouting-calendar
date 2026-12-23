@@ -1,17 +1,8 @@
 {
- "checked_at": "2026-12-22T19:57:17Z",
+ "checked_at": "2026-12-23T19:38:29Z",
  "updated_at": "2026-12-19T17:41:38Z",
  "tracking_since": "2026-10-08T00:46:56Z",
  "events": [
-  {
-   "uid": "emergency-preparedness-safety-mb",
-   "title": "Emergency Preparedness & Safety MB",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "time": null,
-   "location": "1207 Upas st. San Diego, CA 92103, US",
-   "url": "https://www.sdicscouting.org/events/emergency-preparedness-safety-mb"
-  },
   {
    "uid": "american-red-cross-lifeguard-class-2026",
    "title": "American Red Cross Lifeguard Class",
