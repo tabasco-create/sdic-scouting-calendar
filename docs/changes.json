@@ -1,6 +1,94 @@
 {
  "history": [
   {
+   "at": "2026-12-24T19:34:39Z",
+   "added": [
+    {
+     "uid": "advancement-training",
+     "title": "Advancement Training",
+     "start": "2027-01-12",
+     "end": "2027-01-12",
+     "time": null,
+     "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+     "url": "https://www.sdicscouting.org/events/advancement-training"
+    },
+    {
+     "uid": "life-to-eagle-workshop-jan",
+     "title": "Life to Eagle Workshop",
+     "start": "2027-01-24",
+     "end": "2027-01-24",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/life-to-eagle-workshop-jan"
+    },
+    {
+     "uid": "advancement-training-feb",
+     "title": "Advancement Training",
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "time": null,
+     "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+     "url": "https://www.sdicscouting.org/events/advancement-training-feb"
+    },
+    {
+     "uid": "life-to-eagle-workshop-mar",
+     "title": "Life to Eagle Workshop",
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/life-to-eagle-workshop-mar"
+    },
+    {
+     "uid": "advancement-training-mar",
+     "title": "Advancement Training",
+     "start": "2027-03-09",
+     "end": "2027-03-09",
+     "time": null,
+     "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+     "url": "https://www.sdicscouting.org/events/advancement-training-mar"
+    },
+    {
+     "uid": "life-to-eagle-workshop-may",
+     "title": "Life to Eagle Workshop",
+     "start": "2027-05-02",
+     "end": "2027-05-02",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/life-to-eagle-workshop-may"
+    },
+    {
+     "uid": "advancement-training-may",
+     "title": "Advancement Training",
+     "start": "2027-05-23",
+     "end": "2027-05-23",
+     "time": null,
+     "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+     "url": "https://www.sdicscouting.org/events/advancement-training-may"
+    },
+    {
+     "uid": "advancement-training-sept",
+     "title": "Advancement Training",
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "time": null,
+     "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+     "url": "https://www.sdicscouting.org/events/advancement-training-sept"
+    },
+    {
+     "uid": "life-to-eagle-workshop-oct",
+     "title": "Life to Eagle Workshop",
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/life-to-eagle-workshop-oct"
+    }
+   ],
+   "removed": [],
+   "changed": []
+  },
+  {
    "at": "2026-12-19T17:41:38Z",
    "added": [
     {

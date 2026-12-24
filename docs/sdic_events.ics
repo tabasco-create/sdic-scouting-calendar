@@ -135,6 +135,22 @@ LOCATION:Living Coast Discovery Center\, 1000 Gunpowder Point Dr PARKING\,
   Chula Vista\, CA 91910
 END:VEVENT
 BEGIN:VEVENT
+UID:advancement-training@sdicscouting.org
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Advancement Training
+DESCRIPTION:Advancement Training\nAdvancement Training\nWould you like to 
+ become an Eagle Scout Service Project Counselor OR renew your training?\n
+ ‍\nThis is an opportunity to hear all of the latest information that yo
+ u need to know in order to effectively work with prospective Eagle Scouts
+ .\n‍\nIt is also helpful if you wish to serve on an Eagle Scout Board o
+ f Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://www.sdicscou
+ ting.org/events/advancement-training
+URL:https://www.sdicscouting.org/events/advancement-training
+LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
+END:VEVENT
+BEGIN:VEVENT
 UID:roundtable-coastal-sage-20270114@sdicscouting.org
 DTSTAMP:20270114T000000Z
 DTSTART;TZID=America/Los_Angeles:20270114T183000
@@ -233,6 +249,25 @@ DESCRIPTION:Cub Leader Position Specific Training\nCLST\nIf you’re a new
 URL:https://www.sdicscouting.org/events/cub-leader-position-specific-train
  ing
 LOCATION:County Offices 649 West Mission Ave\, Escondido CA 92025
+END:VEVENT
+BEGIN:VEVENT
+UID:life-to-eagle-workshop-jan@sdicscouting.org
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Life to Eagle Workshop
+DESCRIPTION:Life to Eagle Workshop\nLearn How To:\n• Choose an appropria
+ te and challenging Eagle service project\n• Effectively develop and wri
+ te a project proposal\n• Locate an Eagle Project Counselor/Coach\n• C
+ omplete & submit the Eagle Scout Rank Application\n• Request letters of
+  reference\nRSVP is required. Scouts: Life rank only. To reserve a seat a
+ t one of the workshops\, send email to: doris.mccarthy@sdsu.edu. State: N
+ ame of Scout\, Rank\, Unit Number\, Name of Parent\, and District. Youth 
+ must copy parent when sending email to an adult. Have a copy of the Eagle
+  Scout Service Project Workbook and Eagle Scout Rank Application availabl
+ e – download from council website. Comfy is the appropriate dress.\n\nh
+ ttps://www.sdicscouting.org/events/life-to-eagle-workshop-jan
+URL:https://www.sdicscouting.org/events/life-to-eagle-workshop-jan
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-study-mb-day@sdicscouting.org
@@ -637,6 +672,22 @@ LOCATION:Oakoasis County Preserve\, 12620 Wildcat Canyon Road\, Lakeside\,
   CA 92040\, USA
 END:VEVENT
 BEGIN:VEVENT
+UID:advancement-training-feb@sdicscouting.org
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Advancement Training
+DESCRIPTION:Advancement Training\nAdvancement Training\nWould you like to 
+ become an Eagle Scout Service Project Counselor OR renew your training?\n
+ ‍\nThis is an opportunity to hear all of the latest information that yo
+ u need to know in order to effectively work with prospective Eagle Scouts
+ .\n‍\nIt is also helpful if you wish to serve on an Eagle Scout Board o
+ f Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://www.sdicscou
+ ting.org/events/advancement-training-feb
+URL:https://www.sdicscouting.org/events/advancement-training-feb
+LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
+END:VEVENT
+BEGIN:VEVENT
 UID:haltt-session-4-mar-water-2027@sdicscouting.org
 DTSTAMP:20270303T000000Z
 DTSTART;VALUE=DATE:20270303
@@ -694,6 +745,41 @@ URL:https://www.sdicscouting.org/events/wilderness-and-remote-first-aid-ma
  r-2027
 LOCATION:San Diego-Imperial Council\, Boy Scouts of America\, 1207 Upas St
  \, San Diego\, CA 92103\, USA
+END:VEVENT
+BEGIN:VEVENT
+UID:life-to-eagle-workshop-mar@sdicscouting.org
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Life to Eagle Workshop
+DESCRIPTION:Life to Eagle Workshop\nLearn How To:\n• Choose an appropria
+ te and challenging Eagle service project\n• Effectively develop and wri
+ te a project proposal\n• Locate an Eagle Project Counselor/Coach\n• C
+ omplete & submit the Eagle Scout Rank Application\n• Request letters of
+  reference\nRSVP is required. Scouts: Life rank only. To reserve a seat a
+ t one of the workshops\, send email to: doris.mccarthy@sdsu.edu. State: N
+ ame of Scout\, Rank\, Unit Number\, Name of Parent\, and District. Youth 
+ must copy parent when sending email to an adult. Have a copy of the Eagle
+  Scout Service Project Workbook and Eagle Scout Rank Application availabl
+ e – download from council website. Comfy is the appropriate dress.\n\nh
+ ttps://www.sdicscouting.org/events/life-to-eagle-workshop-mar
+URL:https://www.sdicscouting.org/events/life-to-eagle-workshop-mar
+END:VEVENT
+BEGIN:VEVENT
+UID:advancement-training-mar@sdicscouting.org
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Advancement Training
+DESCRIPTION:Advancement Training\nAdvancement Training\nWould you like to 
+ become an Eagle Scout Service Project Counselor OR renew your training?\n
+ ‍\nThis is an opportunity to hear all of the latest information that yo
+ u need to know in order to effectively work with prospective Eagle Scouts
+ .\n‍\nIt is also helpful if you wish to serve on an Eagle Scout Board o
+ f Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://www.sdicscou
+ ting.org/events/advancement-training-mar
+URL:https://www.sdicscouting.org/events/advancement-training-mar
+LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
 END:VEVENT
 BEGIN:VEVENT
 UID:roundtable-coastal-sage-20270311@sdicscouting.org
@@ -1173,6 +1259,25 @@ URL:https://www.sdicscouting.org/events/2027-may-unit-backpacking
 LOCATION:Mataguay Scout Ranch\, 27955 CA-79\, Santa Ysabel\, CA 92080
 END:VEVENT
 BEGIN:VEVENT
+UID:life-to-eagle-workshop-may@sdicscouting.org
+DTSTAMP:20270502T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Life to Eagle Workshop
+DESCRIPTION:Life to Eagle Workshop\nLearn How To:\n• Choose an appropria
+ te and challenging Eagle service project\n• Effectively develop and wri
+ te a project proposal\n• Locate an Eagle Project Counselor/Coach\n• C
+ omplete & submit the Eagle Scout Rank Application\n• Request letters of
+  reference\nRSVP is required. Scouts: Life rank only. To reserve a seat a
+ t one of the workshops\, send email to: doris.mccarthy@sdsu.edu. State: N
+ ame of Scout\, Rank\, Unit Number\, Name of Parent\, and District. Youth 
+ must copy parent when sending email to an adult. Have a copy of the Eagle
+  Scout Service Project Workbook and Eagle Scout Rank Application availabl
+ e – download from council website. Comfy is the appropriate dress.\n\nh
+ ttps://www.sdicscouting.org/events/life-to-eagle-workshop-may
+URL:https://www.sdicscouting.org/events/life-to-eagle-workshop-may
+END:VEVENT
+BEGIN:VEVENT
 UID:trades-merit-badges-day@sdicscouting.org
 DTSTAMP:20270508T000000Z
 DTSTART;VALUE=DATE:20270508
@@ -1379,6 +1484,22 @@ DESCRIPTION:First Aid\, Adult CPR\, and AED\nTopics include:\nAdult CPR an
  www.sdicscouting.org/events/first-aid-adult-cpr-and-aed-may-22-2027
 URL:https://www.sdicscouting.org/events/first-aid-adult-cpr-and-aed-may-22
  -2027
+END:VEVENT
+BEGIN:VEVENT
+UID:advancement-training-may@sdicscouting.org
+DTSTAMP:20270523T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Advancement Training
+DESCRIPTION:Advancement Training\nAdvancement Training\nWould you like to 
+ become an Eagle Scout Service Project Counselor OR renew your training?\n
+ ‍\nThis is an opportunity to hear all of the latest information that yo
+ u need to know in order to effectively work with prospective Eagle Scouts
+ .\n‍\nIt is also helpful if you wish to serve on an Eagle Scout Board o
+ f Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://www.sdicscou
+ ting.org/events/advancement-training-may
+URL:https://www.sdicscouting.org/events/advancement-training-may
+LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
 END:VEVENT
 BEGIN:VEVENT
 UID:haltt-session-4-jun-water-2027@sdicscouting.org
@@ -1899,6 +2020,22 @@ URL:https://www.sdicscouting.org/events/cub-leader-position-specific-train
 LOCATION:County Offices 649 West Mission Ave\, Escondido CA 92025
 END:VEVENT
 BEGIN:VEVENT
+UID:advancement-training-sept@sdicscouting.org
+DTSTAMP:20270926T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Advancement Training
+DESCRIPTION:Advancement Training\nAdvancement Training\nWould you like to 
+ become an Eagle Scout Service Project Counselor OR renew your training?\n
+ ‍\nThis is an opportunity to hear all of the latest information that yo
+ u need to know in order to effectively work with prospective Eagle Scouts
+ .\n‍\nIt is also helpful if you wish to serve on an Eagle Scout Board o
+ f Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://www.sdicscou
+ ting.org/events/advancement-training-sept
+URL:https://www.sdicscouting.org/events/advancement-training-sept
+LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
+END:VEVENT
+BEGIN:VEVENT
 UID:cope-weekend-2027-10@sdicscouting.org
 DTSTAMP:20271008T000000Z
 DTSTART;VALUE=DATE:20271008
@@ -2030,6 +2167,25 @@ LOCATION:San Diego-Imperial Council\, Boy Scouts of America\, 1207 Upas St
  \, San Diego\, CA 92103\, USA
 END:VEVENT
 BEGIN:VEVENT
+UID:life-to-eagle-workshop-oct@sdicscouting.org
+DTSTAMP:20271024T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Life to Eagle Workshop
+DESCRIPTION:Life to Eagle Workshop\nLearn How To:\n• Choose an appropria
+ te and challenging Eagle service project\n• Effectively develop and wri
+ te a project proposal\n• Locate an Eagle Project Counselor/Coach\n• C
+ omplete & submit the Eagle Scout Rank Application\n• Request letters of
+  reference\nRSVP is required. Scouts: Life rank only. To reserve a seat a
+ t one of the workshops\, send email to: doris.mccarthy@sdsu.edu. State: N
+ ame of Scout\, Rank\, Unit Number\, Name of Parent\, and District. Youth 
+ must copy parent when sending email to an adult. Have a copy of the Eagle
+  Scout Service Project Workbook and Eagle Scout Rank Application availabl
+ e – download from council website. Comfy is the appropriate dress.\n\nh
+ ttps://www.sdicscouting.org/events/life-to-eagle-workshop-oct
+URL:https://www.sdicscouting.org/events/life-to-eagle-workshop-oct
+END:VEVENT
+BEGIN:VEVENT
 UID:fall-family-fun-2027@sdicscouting.org
 DTSTAMP:20271029T000000Z
 DTSTART;VALUE=DATE:20271029
@@ -2072,6 +2228,21 @@ LOCATION:Northminster Presbyterian Church\, 4324 Clairemont Mesa Blvd\, Sa
  n Diego\, CA 92117
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-tiwahe-lodge-fellowship@sdicscouting.org
+DTSTAMP:20271112T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:2027 Tiwahe Lodge Fellowship
+DESCRIPTION:2027 Tiwahe Lodge Fellowship\nLodge Fellowship is an annual ev
+ ent for all Arrowmen of Tiwahe Lodge. We hold an annual Fall Fellowship\,
+  this year’s agenda is packed with fun activities and training.\n2027 T
+ iwahe Lodge Fellowship will be held November 12-14 at Camp Balboa. Join u
+ s for Training\, Activities\, and Fellowship!\n\nhttps://www.sdicscouting
+ .org/events/2027-tiwahe-lodge-fellowship
+URL:https://www.sdicscouting.org/events/2027-tiwahe-lodge-fellowship
+LOCATION:Camp Balboa\, 1207 Upas Street\, San Diego\, CA 92103
+END:VEVENT
+BEGIN:VEVENT
 UID:cope-weekend-2027-11@sdicscouting.org
 DTSTAMP:20271112T000000Z
 DTSTART;VALUE=DATE:20271112
@@ -2086,21 +2257,6 @@ DESCRIPTION:Project C.O.P.E.\nChallenging Outdoor Personal Experience\nC.O
  s needs.\n\nhttps://www.sdicscouting.org/events/cope-weekend-2027-11
 URL:https://www.sdicscouting.org/events/cope-weekend-2027-11
 LOCATION:Mataguay Scout Ranch\, 27955 CA-79\, Santa Ysabel\, CA 92076
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-tiwahe-lodge-fellowship@sdicscouting.org
-DTSTAMP:20271112T000000Z
-DTSTART;VALUE=DATE:20271112
-DTEND;VALUE=DATE:20271115
-SUMMARY:2027 Tiwahe Lodge Fellowship
-DESCRIPTION:2027 Tiwahe Lodge Fellowship\nLodge Fellowship is an annual ev
- ent for all Arrowmen of Tiwahe Lodge. We hold an annual Fall Fellowship\,
-  this year’s agenda is packed with fun activities and training.\n2027 T
- iwahe Lodge Fellowship will be held November 12-14 at Camp Balboa. Join u
- s for Training\, Activities\, and Fellowship!\n\nhttps://www.sdicscouting
- .org/events/2027-tiwahe-lodge-fellowship
-URL:https://www.sdicscouting.org/events/2027-tiwahe-lodge-fellowship
-LOCATION:Camp Balboa\, 1207 Upas Street\, San Diego\, CA 92103
 END:VEVENT
 BEGIN:VEVENT
 UID:haltt-recert-2-2027@sdicscouting.org
