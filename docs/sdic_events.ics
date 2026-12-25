@@ -2109,6 +2109,23 @@ LOCATION:Camp Bashor at Otay Lakes County Park\, 2270 Wueste Rd\, Chula Vi
  sta\, CA 91915
 END:VEVENT
 BEGIN:VEVENT
+UID:cub-leader-position-specific-training-october@sdicscouting.org
+DTSTAMP:20271016T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Cub Leader Position Specific Training
+DESCRIPTION:Cub Leader Position Specific Training\nCLST\nIf you’re a new
+  Cub Scout Leader\, or if you’re an experienced leader who is taking on
+  a new position\, these courses are for you! Cub Scout Leader Training wi
+ ll show you everything you need to know\, to get started\, about Cub Scou
+ ting\, your particular role and responsibilities\, and the resources avai
+ lable to help ensure your success.\n\nhttps://www.sdicscouting.org/events
+ /cub-leader-position-specific-training-october
+URL:https://www.sdicscouting.org/events/cub-leader-position-specific-train
+ ing-october
+LOCATION:County Offices 649 West Mission Ave\, Escondido CA 92025
+END:VEVENT
+BEGIN:VEVENT
 UID:first-aid-adult-cpr-and-aed-oct-2027@sdicscouting.org
 DTSTAMP:20271016T000000Z
 DTSTART;VALUE=DATE:20271016
@@ -2130,23 +2147,6 @@ DESCRIPTION:First Aid\, Adult CPR\, and AED\nTopics include:\nAdult CPR an
  www.sdicscouting.org/events/first-aid-adult-cpr-and-aed-oct-2027
 URL:https://www.sdicscouting.org/events/first-aid-adult-cpr-and-aed-oct-20
  27
-END:VEVENT
-BEGIN:VEVENT
-UID:cub-leader-position-specific-training-october@sdicscouting.org
-DTSTAMP:20271016T000000Z
-DTSTART;VALUE=DATE:20271016
-DTEND;VALUE=DATE:20271017
-SUMMARY:Cub Leader Position Specific Training
-DESCRIPTION:Cub Leader Position Specific Training\nCLST\nIf you’re a new
-  Cub Scout Leader\, or if you’re an experienced leader who is taking on
-  a new position\, these courses are for you! Cub Scout Leader Training wi
- ll show you everything you need to know\, to get started\, about Cub Scou
- ting\, your particular role and responsibilities\, and the resources avai
- lable to help ensure your success.\n\nhttps://www.sdicscouting.org/events
- /cub-leader-position-specific-training-october
-URL:https://www.sdicscouting.org/events/cub-leader-position-specific-train
- ing-october
-LOCATION:County Offices 649 West Mission Ave\, Escondido CA 92025
 END:VEVENT
 BEGIN:VEVENT
 UID:wilderness-and-remote-first-aid-oct-2027@sdicscouting.org
